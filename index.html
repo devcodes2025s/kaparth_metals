@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaparth Metals — Raw Materials & Metal Trading</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-content">
+            <div class="loader-name-wrapper">
+                <div class="loader-name-mask">
+                    <h1 class="loader-name">KAPARTH METALS</h1>
+                </div>
+                <div class="loader-tagline">Raw Materials & Metal Trading</div>
+            </div>
+            <div class="loader-bar-wrapper">
+                <div class="loader-bar">
+                    <div class="loader-bar-fill" id="loaderBarFill"></div>
+                </div>
+                <div class="loader-percent" id="loaderPercent">0%</div>
+            </div>
+        </div>
+        <div class="loader-curtain loader-curtain-left"></div>
+        <div class="loader-curtain loader-curtain-right"></div>
+    </div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-k">K</span>APARTH<span class="logo-dot">.</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#materials" class="nav-link">Materials</a>
+                <a href="#stats" class="nav-link">Global Reach</a>
+                <a href="#contact" class="nav-link nav-link-cta">Get in Touch</a>
+            </div>
+            <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#materials" class="mobile-link">Materials</a>
+        <a href="#stats" class="mobile-link">Global Reach</a>
+        <a href="#contact" class="mobile-link">Get in Touch</a>
+    </div>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge scroll-reveal">EST. TRUSTED PARTNER</div>
+            <h1 class="hero-title">
+                <span class="hero-line scroll-reveal">Forging the</span>
+                <span class="hero-line scroll-reveal">Future of</span>
+                <span class="hero-line hero-line-accent scroll-reveal">Metal Trading</span>
+            </h1>
+            <p class="hero-desc scroll-reveal">
+                Global leaders in sourcing, trading, and distributing premium metals
+                and raw materials across continents.
+            </p>
+            <div class="hero-actions scroll-reveal">
+                <a href="#contact" class="btn btn-primary">Start Trading</a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>COPPER</span><span class="marquee-dot">&#9670;</span>
+                <span>ALUMINUM</span><span class="marquee-dot">&#9670;</span>
+                <span>STEEL</span><span class="marquee-dot">&#9670;</span>
+                <span>ZINC</span><span class="marquee-dot">&#9670;</span>
+                <span>NICKEL</span><span class="marquee-dot">&#9670;</span>
+                <span>TITANIUM</span><span class="marquee-dot">&#9670;</span>
+                <span>IRON ORE</span><span class="marquee-dot">&#9670;</span>
+                <span>BRASS</span><span class="marquee-dot">&#9670;</span>
+                <span>COPPER</span><span class="marquee-dot">&#9670;</span>
+                <span>ALUMINUM</span><span class="marquee-dot">&#9670;</span>
+                <span>STEEL</span><span class="marquee-dot">&#9670;</span>
+                <span>ZINC</span><span class="marquee-dot">&#9670;</span>
+                <span>NICKEL</span><span class="marquee-dot">&#9670;</span>
+                <span>TITANIUM</span><span class="marquee-dot">&#9670;</span>
+                <span>IRON ORE</span><span class="marquee-dot">&#9670;</span>
+                <span>BRASS</span><span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="section-label scroll-reveal">Who We Are</div>
+                    <h2 class="section-title scroll-reveal">
+                        Built on Trust,<br>Forged in <span class="text-accent">Excellence</span>
+                    </h2>
+                </div>
+                <div class="about-right">
+                    <p class="about-text scroll-reveal">
+                        Kaparth Metals stands at the forefront of the global metals trade.
+                        We bridge the gap between raw material producers and industries worldwide,
+                        ensuring seamless supply chains backed by decades of expertise.
+                    </p>
+                    <p class="about-text scroll-reveal">
+                        Our commitment to quality, transparency, and reliability has made us
+                        a trusted partner for manufacturers, construction firms, and industrial
+                        enterprises across the globe.
+                    </p>
+                    <div class="about-features scroll-reveal">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <span>Certified Quality</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <span>Global Network</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </div>
+                            <span>Fast Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <section id="services" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">What We Do</div>
+                <h2 class="section-title scroll-reveal">
+                    Comprehensive <span class="text-accent">Trading Solutions</span>
+                </h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal" data-tilt>
+                    <div class="service-number">01</div>
+                    <div class="service-icon-3d">
+                        <div class="cube">
+                            <div class="cube-face cube-front"></div>
+                            <div class="cube-face cube-back"></div>
+                            <div class="cube-face cube-right"></div>
+                            <div class="cube-face cube-left"></div>
+                            <div class="cube-face cube-top"></div>
+                            <div class="cube-face cube-bottom"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Metal Sourcing</h3>
+                    <p class="service-desc">Direct procurement from certified mines and refineries worldwide, ensuring premium grade materials at competitive prices.</p>
+                </div>
+                <div class="service-card scroll-reveal" data-tilt>
+                    <div class="service-number">02</div>
+                    <div class="service-icon-3d">
+                        <div class="octahedron">
+                            <div class="octa-face octa-1"></div>
+                            <div class="octa-face octa-2"></div>
+                            <div class="octa-face octa-3"></div>
+                            <div class="octa-face octa-4"></div>
+                            <div class="octa-face octa-5"></div>
+                            <div class="octa-face octa-6"></div>
+                            <div class="octa-face octa-7"></div>
+                            <div class="octa-face octa-8"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Supply Chain Mgmt</h3>
+                    <p class="service-desc">End-to-end logistics management from origin to destination, optimizing routes and reducing transit times.</p>
+                </div>
+                <div class="service-card scroll-reveal" data-tilt>
+                    <div class="service-number">03</div>
+                    <div class="service-icon-3d">
+                        <div class="pyramid">
+                            <div class="pyramid-face pyr-1"></div>
+                            <div class="pyramid-face pyr-2"></div>
+                            <div class="pyramid-face pyr-3"></div>
+                            <div class="pyramid-face pyr-4"></div>
+                            <div class="pyramid-face pyr-base"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Quality Assurance</h3>
+                    <p class="service-desc">Rigorous testing and certification at every stage. Every shipment meets international standards and specifications.</p>
+                </div>
+                <div class="service-card scroll-reveal" data-tilt>
+                    <div class="service-number">04</div>
+                    <div class="service-icon-3d">
+                        <div class="ring-3d">
+                            <div class="ring-segment" style="--i:0"></div>
+                            <div class="ring-segment" style="--i:1"></div>
+                            <div class="ring-segment" style="--i:2"></div>
+                            <div class="ring-segment" style="--i:3"></div>
+                            <div class="ring-segment" style="--i:4"></div>
+                            <div class="ring-segment" style="--i:5"></div>
+                            <div class="ring-segment" style="--i:6"></div>
+                            <div class="ring-segment" style="--i:7"></div>
+                            <div class="ring-segment" style="--i:8"></div>
+                            <div class="ring-segment" style="--i:9"></div>
+                            <div class="ring-segment" style="--i:10"></div>
+                            <div class="ring-segment" style="--i:11"></div>
+                        </div>
+                    </div>
+                    <h3 class="service-title">Market Advisory</h3>
+                    <p class="service-desc">Real-time market intelligence and pricing insights to help you make informed trading decisions and hedge risks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MATERIALS SECTION ===================== -->
+    <section id="materials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">Our Portfolio</div>
+                <h2 class="section-title scroll-reveal">
+                    Premium <span class="text-accent">Materials</span>
+                </h2>
+            </div>
+            <div class="materials-showcase">
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 25; --sat: 80%; --light: 55%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Copper</h3>
+                        <p>High-conductivity copper cathodes, rods, and wire for electrical and industrial applications.</p>
+                        <span class="material-grade">Grade: LME Grade A</span>
+                    </div>
+                </div>
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 210; --sat: 10%; --light: 70%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Aluminum</h3>
+                        <p>Premium aluminium ingots, billets, and sheets for aerospace, automotive, and construction.</p>
+                        <span class="material-grade">Grade: P1020A</span>
+                    </div>
+                </div>
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 0; --sat: 0%; --light: 45%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Steel</h3>
+                        <p>Structural steel, stainless steel, and specialty alloys for heavy industry and manufacturing.</p>
+                        <span class="material-grade">Grade: SS304 / SS316</span>
+                    </div>
+                </div>
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 200; --sat: 15%; --light: 60%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Zinc</h3>
+                        <p>Special high-grade zinc for galvanizing, die-casting, and chemical applications.</p>
+                        <span class="material-grade">Grade: SHG 99.995%</span>
+                    </div>
+                </div>
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 130; --sat: 10%; --light: 55%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Nickel</h3>
+                        <p>Primary nickel and ferronickel for stainless steel production and battery manufacturing.</p>
+                        <span class="material-grade">Grade: Class I</span>
+                    </div>
+                </div>
+                <div class="material-item scroll-reveal">
+                    <div class="material-visual">
+                        <div class="material-sphere" style="--hue: 270; --sat: 15%; --light: 50%;">
+                            <div class="sphere-ring sphere-ring-1"></div>
+                            <div class="sphere-ring sphere-ring-2"></div>
+                            <div class="sphere-ring sphere-ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="material-info">
+                        <h3>Titanium</h3>
+                        <p>Aerospace-grade titanium sponge, ingots, and mill products for demanding applications.</p>
+                        <span class="material-grade">Grade: Ti-6Al-4V</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== STATS SECTION ===================== -->
+    <section id="stats" class="section section-dark">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item scroll-reveal">
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Years of Experience</div>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <div class="stat-number" data-target="40">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-suffix">K</div>
+                    <div class="stat-label">Tonnes Traded Annually</div>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Client Retention Rate</div>
+                </div>
+            </div>
+        </div>
+        <!-- Parallax floating 3D shapes background -->
+        <div class="floating-shapes">
+            <div class="float-shape shape-1"></div>
+            <div class="float-shape shape-2"></div>
+            <div class="float-shape shape-3"></div>
+            <div class="float-shape shape-4"></div>
+            <div class="float-shape shape-5"></div>
+        </div>
+    </section>
+
+    <!-- ===================== PROCESS SECTION ===================== -->
+    <section id="process" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">How It Works</div>
+                <h2 class="section-title scroll-reveal">
+                    Our <span class="text-accent">Process</span>
+                </h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-line"></div>
+                <div class="process-step scroll-reveal">
+                    <div class="process-dot"></div>
+                    <div class="process-card">
+                        <span class="process-num">01</span>
+                        <h3>Inquiry</h3>
+                        <p>Share your material requirements, specifications, and volume needs with our team.</p>
+                    </div>
+                </div>
+                <div class="process-step scroll-reveal">
+                    <div class="process-dot"></div>
+                    <div class="process-card">
+                        <span class="process-num">02</span>
+                        <h3>Sourcing</h3>
+                        <p>We identify optimal sources from our global network of certified suppliers and mines.</p>
+                    </div>
+                </div>
+                <div class="process-step scroll-reveal">
+                    <div class="process-dot"></div>
+                    <div class="process-card">
+                        <span class="process-num">03</span>
+                        <h3>Quality Check</h3>
+                        <p>Every batch undergoes rigorous testing and certification before dispatch.</p>
+                    </div>
+                </div>
+                <div class="process-step scroll-reveal">
+                    <div class="process-dot"></div>
+                    <div class="process-card">
+                        <span class="process-num">04</span>
+                        <h3>Delivery</h3>
+                        <p>Optimized logistics ensure your materials arrive on time, every time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA SECTION ===================== -->
+    <section id="cta" class="section section-cta">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2 class="cta-title">Ready to Secure Your<br><span class="text-accent">Metal Supply?</span></h2>
+                <p class="cta-desc">Partner with Kaparth Metals for reliable, quality-assured metal trading solutions tailored to your industry needs.</p>
+                <a href="#contact" class="btn btn-primary btn-large">Request a Quote</a>
+            </div>
+        </div>
+        <div class="cta-bg-shapes">
+            <div class="cta-shape cta-shape-1"></div>
+            <div class="cta-shape cta-shape-2"></div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="section-label scroll-reveal">Contact Us</div>
+                    <h2 class="section-title scroll-reveal">
+                        Let's <span class="text-accent">Connect</span>
+                    </h2>
+                    <p class="contact-desc scroll-reveal">
+                        Whether you need a quote, have questions about our materials, or want to explore a partnership — we're here.
+                    </p>
+                    <div class="contact-details scroll-reveal">
+                        <div class="contact-detail">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            <span>trade@kaparthmetals.com</span>
+                        </div>
+                        <div class="contact-detail">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="contact-detail">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <span>Mumbai, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right scroll-reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Company Name">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Material of Interest</option>
+                                <option>Copper</option>
+                                <option>Aluminum</option>
+                                <option>Steel</option>
+                                <option>Zinc</option>
+                                <option>Nickel</option>
+                                <option>Titanium</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="4" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo footer-logo">
+                        <span class="logo-k">K</span>APARTH<span class="logo-dot">.</span>
+                    </a>
+                    <p>Global leaders in metals and raw materials trading. Quality. Reliability. Trust.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#materials">Materials</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Materials</h4>
+                    <a href="#">Copper</a>
+                    <a href="#">Aluminum</a>
+                    <a href="#">Steel</a>
+                    <a href="#">Zinc & Nickel</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Certifications</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kaparth Metals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cursor follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
